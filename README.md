@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Geetasree-67/Solutions/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Geetasree-67/Solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Geetasree-67/Solutions/tree/master/0090-subsets-ii) |
+| [0118-pascals-triangle](https://github.com/Geetasree-67/Solutions/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Geetasree-67/Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Geetasree-67/Solutions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Geetasree-67/Solutions/tree/master/0137-single-number-ii) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/Geetasree-67/Solutions/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/Geetasree-67/Solutions/tree/master/0070-climbing-stairs) |
+| [0118-pascals-triangle](https://github.com/Geetasree-67/Solutions/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Geetasree-67/Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/Geetasree-67/Solutions/tree/master/0131-palindrome-partitioning) |
 | [0264-ugly-number-ii](https://github.com/Geetasree-67/Solutions/tree/master/0264-ugly-number-ii) |
