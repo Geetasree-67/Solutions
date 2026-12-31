@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Geetasree-67/Solutions/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Geetasree-67/Solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3925-concatenate-array-with-reverse](https://github.com/Geetasree-67/Solutions/tree/master/3925-concatenate-array-with-reverse) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Geetasree-67/Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Math
 |  |
 | ------- |
@@ -328,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Geetasree-67/Solutions/tree/master/1480-running-sum-of-1d-array) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Geetasree-67/Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Design
 |  |
 | ------- |
