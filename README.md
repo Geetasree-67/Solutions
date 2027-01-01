@@ -453,4 +453,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Geetasree-67/Solutions/tree/master/0278-first-bad-version) |
+## Database
+|  |
+| ------- |
+| [0196-delete-duplicate-emails](https://github.com/Geetasree-67/Solutions/tree/master/0196-delete-duplicate-emails) |
 <!---LeetCode Topics End-->
