@@ -291,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Geetasree-67/Solutions/tree/master/0069-sqrtx) |
 | [0278-first-bad-version](https://github.com/Geetasree-67/Solutions/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Geetasree-67/Solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0374-guess-number-higher-or-lower](https://github.com/Geetasree-67/Solutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Geetasree-67/Solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1201-ugly-number-iii](https://github.com/Geetasree-67/Solutions/tree/master/1201-ugly-number-iii) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Geetasree-67/Solutions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -474,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Geetasree-67/Solutions/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/Geetasree-67/Solutions/tree/master/0374-guess-number-higher-or-lower) |
 ## Database
 |  |
 | ------- |
